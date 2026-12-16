@@ -1,0 +1,22 @@
+# Moi truong ao va cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ket qua sinh ra khi chay (khong nop)
+*.pcap
+*.log
+system_monitor.log
+icmp_original.pcap
+icmp_modified.pcap
+
+# Bi mat - KHONG dua len kho cong khai
+*.token
+token.txt
+.env
+
+# He thong
+.DS_Store
+Thumbs.db
